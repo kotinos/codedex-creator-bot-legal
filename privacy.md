@@ -2,7 +2,7 @@
 
 Last updated: 16 December 2026
 
-This policy explains what the Launchpoint Discord Bot ("the bot") stores and why.
+This policy explains what the Codedex Creator Bot ("the bot") stores and why.
 
 ## What the bot does not collect
 
@@ -33,7 +33,7 @@ parties, or used for advertising. Discord handles the messages the bot posts, un
 ## Removing data
 
 Removing the bot from a server stops it from posting there. To ask for stored data to be deleted,
-[open an issue](https://github.com/kotinos/launchpoint-bot-legal/issues).
+[open an issue](https://github.com/kotinos/codedex-creator-bot-legal/issues).
 
 ## Changes
 

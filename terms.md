@@ -2,7 +2,7 @@
 
 Last updated: 16 December 2026
 
-These terms cover your use of the Launchpoint Discord Bot ("the bot"). By adding the bot to a
+These terms cover your use of the Codedex Creator Bot ("the bot"). By adding the bot to a
 server or using its commands, you agree to them.
 
 ## What the bot does
@@ -36,5 +36,5 @@ change means you accept the new terms.
 
 ## Contact
 
-[Open an issue](https://github.com/kotinos/launchpoint-bot-legal/issues) on this site's
+[Open an issue](https://github.com/kotinos/codedex-creator-bot-legal/issues) on this site's
 repository.

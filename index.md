@@ -1,6 +1,6 @@
-# Launchpoint Discord Bot
+# Codedex Creator Bot
 
 - [Terms of Service](terms.html)
 - [Privacy Policy](privacy.html)
 
-Questions or requests: [open an issue](https://github.com/kotinos/launchpoint-bot-legal/issues).
+Questions or requests: [open an issue](https://github.com/kotinos/codedex-creator-bot-legal/issues).
